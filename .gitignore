@@ -1,0 +1,5 @@
+# Ignore raw/large CSV over GitHub 100MB limit if deploying online
+data/03_INTEGRASI/master_table.csv
+__pycache__/
+*.pyc
+.venv/

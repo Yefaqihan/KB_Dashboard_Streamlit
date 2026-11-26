@@ -1,0 +1,1 @@
+Evaluasi temporal pada data uji 2023 (70080 baris): OLS memperoleh R2=0.8373, RMSE=86.9059 W, MAE=60.4839 W; sedangkan Random Forest memperoleh R2=0.9006, RMSE=67.9151 W, MAE=35.7769 W. Variabel cuaca paling berpengaruh terhadap daya PV menurut feature importance Random Forest adalah direct_radiation (importance=0.7712).

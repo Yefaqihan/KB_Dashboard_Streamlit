@@ -1,0 +1,179 @@
+country,country_long,name,gppd_idnr,capacity_mw,latitude,longitude,primary_fuel,commissioning_year,owner,source,estimated_generation_gwh_2013,estimated_generation_gwh_2014,estimated_generation_gwh_2015,estimated_generation_gwh_2016,estimated_generation_gwh_2017
+IDN,Indonesia,Amamapare Port power station,WRI1075798,195.0,-4.8278,136.8391,Coal,1998.0,PT Puncakjaya Power,GCPT,,,,,1061.18
+IDN,Indonesia,Ampenan,WRI1000736,56.284,-8.5667,116.0667,Oil,,PLN - West Nusa Tenggara Regional Unit/NTB,Indonesia Power Generation,,,,,101.59
+IDN,Indonesia,Amurang power station,WRI1075799,60.0,1.1825,124.4806,Coal,2012.0,PLN,GCPT,,,,,326.51
+IDN,Indonesia,Asahan I,WRI1000737,180.0,2.5113,99.259,Hydro,,PT Bajradaya Sentranusa (China Huadian Corporation 70% + PJB 26.5%+Nusa Konstruksi Engineering 3.5%),Indonesia Power Generation,614.23,443.82,523.3,555.94,592.43
+IDN,Indonesia,Bakaru,WRI1000738,126.0,-3.1141,119.6042,Hydro,,PLN-South&South East Sulawesi Regional Unit,Indonesia Power Generation,423.6,334.58,350.67,415.34,424.69
+IDN,Indonesia,Balambano,WRI1000739,130.0,-2.5213,121.357,Hydro,,PT. Inco,Indonesia Power Generation,338.09,252.07,306.96,344.3,354.37
+IDN,Indonesia,Banten Serang power station,WRI1075800,660.0,-5.883,106.0459,Coal,2017.0,PT Lestari Baten Energi (LBE),GCPT,,,,,3591.7
+IDN,Indonesia,Batu Hijau power station,WRI1075801,124.0,-8.9012,116.7382,Coal,1999.0,Pt Newmont Nusa Tenggara,GCPT,,,,,674.8
+IDN,Indonesia,Bengkok+Dago/saguling,WRI1000743,3.85,-6.6247,107.5564,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,13.0,10.85,13.53,13.6,13.49
+IDN,Indonesia,Besai - Way Kanan,WRI1000744,92.8,-4.9822,104.8051,Hydro,,PLN-South Sumatera Generation Unit,Indonesia Power Generation,268.15,244.77,253.6,273.52,280.63
+IDN,Indonesia,Bili bili,WRI1000745,20.1,-5.2779,119.5817,Hydro,,PLN,Indonesia Power Generation,60.04,44.78,55.22,61.21,62.74
+IDN,Indonesia,Bitung - Menado,WRI1000746,56.62,1.4451,125.1824,Oil,,PLN-Nth & Ctrl Sulawesi & Gorontalo Reg Unit,Indonesia Power Generation,,,,,102.2
+IDN,Indonesia,Celukan Bawang power station,WRI1075802,381.0,-8.1963,114.8516,Coal,2015.0,PT General Energy Bali,GCPT,,,,,2073.39
+IDN,Indonesia,Cikalong/saguling,WRI1000747,19.2,-6.9039,107.6186,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,70.7,65.53,63.95,76.04,65.27
+IDN,Indonesia,Cikarang Babelan power station,WRI1075803,280.0,-6.1161,107.052,Coal,2017.0,PT Cikarang Listrindo,GCPT,,,,,1523.75
+IDN,Indonesia,Cilacap Sumber power station,WRI1075804,1260.0,-7.6832,109.0964,Coal,2011.0,Sumber Segara Primadaya,GCPT,,,,,6856.89
+IDN,Indonesia,CirataI & II,WRI1000748,1008.0,-6.7004,107.3671,Hydro,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,3426.09,2354.32,3099.69,3272.44,3205.36
+IDN,Indonesia,Darajat 1,WRI1000750,55.0,-7.2173,107.7394,Geothermal,,PLN – Indonesia Power,Indonesia Power Generation,,,,,
+IDN,Indonesia,Darajat 2  3,WRI1000751,215.0,-7.2173,107.7394,Geothermal,,PT. Chevron Geothermal Darajat  Ltd,Indonesia Power Generation,,,,,
+IDN,Indonesia,Dieng,WRI1000752,60.0,-7.2061,109.9119,Geothermal,,PT. Geo Dipa Energy,Indonesia Power Generation,,,,,
+IDN,Indonesia,Giringan - Pamekasan,WRI1000755,3.2,-7.7201,111.6715,Hydro,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,6.65,6.55,7.17,7.1,7.08
+IDN,Indonesia,Golang - Pamekasan,WRI1000756,2.7,-8.1408,111.1317,Hydro,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,9.34,6.6,8.09,9.68,9.64
+IDN,Indonesia,Gunung Malang,WRI1000758,25.536,-6.7409,106.673,Oil,,PLN-East Kalimantan Regional Unit,Indonesia Power Generation,,,,,46.09
+IDN,Indonesia,Gunung Salak,WRI1000759,375.0,-6.7416,106.648,Geothermal,,PT. Chevron Geothermal Salak  Ltd,Indonesia Power Generation,,,,,
+IDN,Indonesia,Jatiluhur,WRI1000762,186.0,-6.523,107.389,Hydro,,Perum Jasa Tirta II,Indonesia Power Generation,670.77,452.3,524.85,671.81,664.17
+IDN,Indonesia,Kalteng-1 Pulang Pisau power station,WRI1075805,120.0,-2.8226,114.2088,Coal,2015.0,PT PLN Persero,GCPT,,,,,653.03
+IDN,Indonesia,Kaltim Teluk Balikpapan power station,WRI1075806,220.0,-1.1704,116.7887,Coal,2015.0,PLN,GCPT,,,,,1197.23
+IDN,Indonesia,Kamojang 1  2  3,WRI1000764,140.0,-6.4239,107.4553,Geothermal,,PLN – Indonesia Power,Indonesia Power Generation,,,,,
+IDN,Indonesia,Kamojang 4,WRI1000765,60.0,-6.4239,107.4553,Geothermal,,PT. Pertamina Geothermal Energy,Indonesia Power Generation,,,,,
+IDN,Indonesia,Kayu Merah - Ternate,WRI1000769,21.084,0.8,127.4,Oil,,PLN - Maluku Regional Unit,Indonesia Power Generation,,,,,38.05
+IDN,Indonesia,Keban Agung power station,WRI1075807,270.0,-3.7515,103.6481,Coal,2015.0,PT Primanaya Energi,GCPT,,,,,1469.33
+IDN,Indonesia,Kendari - Rental,WRI1000771,36.3,1.0591,120.798,Oil,,PLN - Rental,Indonesia Power Generation,,,,,65.52
+IDN,Indonesia,Ketapang Smelter power station,WRI1075808,80.0,-2.3662,110.1573,Coal,2016.0,PT Well Harvest Winning Alumina Refinery,GCPT,,,,,435.35
+IDN,Indonesia,Ketenger / mrica,WRI1000772,8.04,-7.5097,109.2778,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,33.59,25.5,29.83,35.02,32.34
+IDN,Indonesia,Klambu/Mrica,WRI1000773,1.117,-7.0069,110.7964,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,3.78,3.34,3.9,3.88,3.58
+IDN,Indonesia,Koto Panjang Kampar,WRI1000775,114.0,0.2905,100.8814,Hydro,,PLN,Indonesia Power Generation,419.08,310.21,359.57,397.38,420.15
+IDN,Indonesia,Kracak/saguling,WRI1000776,18.9,-6.9039,107.6186,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,69.59,64.51,62.95,74.85,64.25
+IDN,Indonesia,Lahendong (Binary Cycle),WRI1000777,20.0,1.3346,124.8392,Geothermal,,BPPT + Pertamina,Indonesia Power Generation,,,,,
+IDN,Indonesia,Lahendong IV,WRI1000778,80.0,1.2542,124.8225,Geothermal,,PLN + Pertamina Geothermal Energy,Indonesia Power Generation,,,,,
+IDN,Indonesia,Lamajan/saguling,WRI1000779,19.56,-6.9039,107.6186,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,72.02,65.75,64.14,77.47,66.5
+IDN,Indonesia,Lampung Sebalang power station,WRI1075809,200.0,-5.5859,105.3872,Coal,2015.0,PT PLN Persero,GCPT,,,,,1088.39
+IDN,Indonesia,Larona,WRI1000780,165.0,-2.8194,121.5783,Hydro,,PT. Inco,Indonesia Power Generation,487.39,423.65,445.46,510.49,460.54
+IDN,Indonesia,Lau Renun,WRI1000781,82.0,3.0824,98.065,Hydro,,PLN - Pandan Sector,Indonesia Power Generation,281.58,231.76,248.79,271.47,271.06
+IDN,Indonesia,Lodoyo - Brantas,WRI1000783,4.5,-8.1613,112.2173,Hydro,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,17.16,12.97,15.44,18.26,17.08
+IDN,Indonesia,Maninjau III,WRI1000785,123.0,-0.2923,100.152,Hydro,,PLN-South Sumatera Generation Unit,Indonesia Power Generation,319.89,238.5,290.43,325.76,335.29
+IDN,Indonesia,Medan Steel Mill Power Plant,WRI1075810,60.0,3.6676,98.6654,Coal,2017.0,PT Gahapi Nisco Steel,GCPT,,,,,326.51
+IDN,Indonesia,Mendalan - Brantas,WRI1000788,23.0,-7.854,112.3316,Hydro,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,89.18,64.91,69.64,87.87,83.64
+IDN,Indonesia,Merak power station,WRI1075811,120.0,-5.884,106.0642,Coal,2014.0,PT Merak Energi,GCPT,,,,,653.03
+IDN,Indonesia,Minahasa - rental,WRI1000791,35.0,-1.4789,122.3858,Oil,,PLN - rental,Indonesia Power Generation,,,,,63.17
+IDN,Indonesia,Musi,WRI1000792,215.475,-3.766,102.435,Hydro,,PLN-South Sumatera Generation Unit,Indonesia Power Generation,561.45,422.24,513.22,571.75,588.43
+IDN,Indonesia,Ngebel - Pamekasan,WRI1000793,2.2,-7.7891,111.6167,Hydro,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,7.89,7.12,8.26,8.38,7.91
+IDN,Indonesia,North Duri Cogeneration Plant,WRI1000794,300.0,1.3722,101.226,Gas,,PT Mandau Cipta Tenaga Nusanatara (subsidiary of Chevron),Indonesia Power Generation,,,,,1250.01
+IDN,Indonesia,PB. Sudirman/Mrica,WRI1000800,180.9,-7.3927,109.6054,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,574.49,398.71,459.9,565.77,567.57
+IDN,Indonesia,PLTG (ex PLTD Sunyaragi),WRI1000809,18.0,-7.4064,109.5842,Gas,,PLN-South Sumatera Generation Unit,Indonesia Power Generation,,,,,75.0
+IDN,Indonesia,PLTG Belawan,WRI1000817,260.0,3.5833,98.6667,Gas,,PLN / KITSUMBAGUT,Indonesia Power Generation,,,,,1083.34
+IDN,Indonesia,PLTG Belawan TTF,WRI1000818,105.0,3.5833,98.6667,Gas,,PLN / KITSUMBAGUT,Indonesia Power Generation,,,,,437.5
+IDN,Indonesia,PLTG Cikarang Listrindo,WRI1000821,150.0,-6.1133,106.7788,Gas,,PT. Cikarang Listrindo,Indonesia Power Generation,,,,,625.0
+IDN,Indonesia,PLTG Cilacap,WRI1000822,55.0,-7.7264,109.0094,Gas,,PLN – Indonesia Power,Indonesia Power Generation,,,,,229.17
+IDN,Indonesia,PLTG Duri ex PLTG Sunyaragi Cent Java,WRI1000824,20.0,-7.4064,109.5842,Gas,,PLN,Indonesia Power Generation,,,,,83.33
+IDN,Indonesia,PLTG Gilimanuk,WRI1000825,133.0,-8.1716,114.4344,Gas,,PT. Indonesia Power,Indonesia Power Generation,,,,,554.17
+IDN,Indonesia,PLTG Grati,WRI1000829,302.0,-7.6517,113.0244,Gas,,PT. Indonesia Power,Indonesia Power Generation,,,,,1258.35
+IDN,Indonesia,PLTG Gresik,WRI1000830,80.0,-7.1633,112.6615,Gas,,PLN – Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,,,,,333.33
+IDN,Indonesia,PLTG Keramasan,WRI1000833,145.0,-2.9167,104.7458,Gas,,PT Asta Keramasan Energy (AKE),Indonesia Power Generation,,,,,604.17
+IDN,Indonesia,PLTG Keramasan #1 2 3 4,WRI1000834,65.0,-2.9167,104.7458,Gas,,PLN-South Sumatera Generation Unit,Indonesia Power Generation,,,,,270.83
+IDN,Indonesia,PLTG Krakatau Posco Energy,WRI1000835,200.0,-6.0048,105.9961,Gas,,PT. Krakatau Posco Energy (JV : Korea Posco Energy (70%) + PT. Krakatau Daya Listrik (30%)),Indonesia Power Generation,,,,,833.34
+IDN,Indonesia,PLTG Muara Tawar B-3,WRI1000836,420.0,-6.0867,106.9987,Gas,,PT. PJB,Indonesia Power Generation,,,,,1750.02
+IDN,Indonesia,PLTG Muara Tawar Block 4,WRI1000837,420.0,-6.0867,106.9987,Gas,,PT. PJB,Indonesia Power Generation,,,,,1750.02
+IDN,Indonesia,PLTG Pemaron,WRI1000844,97.0,-8.1189,115.0887,Gas,,PT. Indonesia Power,Indonesia Power Generation,,,,,404.17
+IDN,Indonesia,PLTG Pesanggaran,WRI1000845,122.0,-8.7157,115.214,Gas,,PT. Indonesia Power,Indonesia Power Generation,,,,,508.34
+IDN,Indonesia,PLTG Priok,WRI1000846,52.0,-6.1071,106.8716,Gas,,PT. Indonesia Power,Indonesia Power Generation,,,,,216.66
+IDN,Indonesia,PLTG Sengkang/Wajo,WRI1000849,180.0,-5.14,119.4221,Gas,,PT. Energy Sengkang,Indonesia Power Generation,,,,,750.01
+IDN,Indonesia,PLTG Sunyaragi 1 2 3 4,WRI1000855,80.0,-7.4064,109.5842,Gas,,PLN – Indonesia Power,Indonesia Power Generation,,,,,333.33
+IDN,Indonesia,PLTG Tarakan,WRI1000858,23.0,3.3,117.6333,Gas,,PT. Cahaya Sakti,Indonesia Power Generation,,,,,95.83
+IDN,Indonesia,PLTG Tello,WRI1000859,123.0,-5.14,119.4221,Gas,,PLN-South&South East Sulawesi Regional Unit,Indonesia Power Generation,,,,,512.5
+IDN,Indonesia,PLTGB Singkawang,WRI1000867,9.0,0.9,109.0,Gas,,PLT – rented from PT. Krista Inti Persada,Indonesia Power Generation,,,,,37.5
+IDN,Indonesia,PLTGB Tanjung Batu,WRI1000868,2.0,-0.5,117.15,Gas,,PLN – sewa,Indonesia Power Generation,,,,,8.33
+IDN,Indonesia,PLTGU Bekasi Power,WRI1000870,130.0,-6.2611,107.1528,Gas,,PT. Bekasi Power/PT. Kawasan Industri Jababeka Tbk,Indonesia Power Generation,,,,,541.67
+IDN,Indonesia,PLTGU Belawan – Sicanang,WRI1000871,817.0,3.7715,98.6687,Gas,,PLN / KITSUMBAGUT,Indonesia Power Generation,,,,,3404.21
+IDN,Indonesia,PLTGU Cilegon,WRI1000874,903.0,-5.9306,106.1042,Gas,,PLN Cilegon Generation Unit,Indonesia Power Generation,,,,,3762.55
+IDN,Indonesia,PLTGU Grati,WRI1000875,461.0,-7.6517,113.0244,Gas,,PT. Indonesia Power,Indonesia Power Generation,,,,,1920.86
+IDN,Indonesia,PLTGU Gresik,WRI1000876,1579.0,-7.1633,112.6615,Gas,,PLN – Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,,,,,6579.26
+IDN,Indonesia,PLTGU Krakatau Daya Listrik (KDL),WRI1000878,400.0,-5.9924,105.9849,Gas,,PT. Krakatau Daya Listrik,Indonesia Power Generation,,,,,1666.69
+IDN,Indonesia,PLTGU Muara Karang Block I,WRI1000879,509.0,-6.1087,106.7877,Gas,,PLN – Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,,,,,2120.86
+IDN,Indonesia,PLTGU Muara Karang repowering,WRI1000880,753.0,-6.1087,106.7877,Gas,,PLN – Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,,,,,3137.54
+IDN,Indonesia,PLTGU Muara Karang repowering Blok 2,WRI1000881,210.0,-6.1087,106.7877,Gas,,PLN – Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,,,,,875.01
+IDN,Indonesia,PLTGU Muara Tawar Block 1 &2,WRI1000882,920.0,-6.0867,106.9987,Gas,,PT. PJB,Indonesia Power Generation,,,,,3833.39
+IDN,Indonesia,PLTGU Muara Tawar Block 5,WRI1000883,384.0,-6.0867,106.9987,Gas,,PT. PJB,Indonesia Power Generation,,,,,1600.02
+IDN,Indonesia,PLTGU Priok Block 1   2,WRI1000885,1180.0,-6.1102,106.8671,Gas,,PT. Indonesia Power,Indonesia Power Generation,,,,,4916.73
+IDN,Indonesia,PLTGU Sengkang/Wajo,WRI1000886,135.0,-5.14,119.4221,Gas,,PT. Energy Sengkang,Indonesia Power Generation,,,,,562.5
+IDN,Indonesia,PLTGU Tambak Lorok,WRI1000887,1034.0,-6.9505,110.434,Gas,,PLN – Indonesia Power,Indonesia Power Generation,,,,,4308.39
+IDN,Indonesia,PLTMG Panaran,WRI1000894,24.0,0.1807,101.8444,Gas,,bright PLN Batam,Indonesia Power Generation,,,,,100.0
+IDN,Indonesia,PLTMG Pulau Bunyu,WRI1000898,2.0,3.5,117.8333,Gas,,PLN,Indonesia Power Generation,,,,,8.33
+IDN,Indonesia,PLTMG Tj. Jabung,WRI1000904,8.0,-1.0167,104.3667,Gas,,PT. Tanjung Jabung Power,Indonesia Power Generation,,,,,33.33
+IDN,Indonesia,PLTU - Palu - Mpanau - Tawaeli,WRI1000906,30.0,-0.8917,119.8707,Coal,,PT. Pusaka Jaya Palu Power,Indonesia Power Generation,,,,,163.25
+IDN,Indonesia,PLTU -Jeneponto I & II,WRI1000907,250.0,-5.6184,119.5506,Coal,,PT Bosowa Energy,Indonesia Power Generation,,,,,1360.49
+IDN,Indonesia,PLTU Asam-asam 1 & 2,WRI1000910,260.0,-3.9253,115.1043,Coal,,PLN - South Kalimantan Regional Unit,Indonesia Power Generation,,,,,1414.91
+IDN,Indonesia,PLTU Banjarsari/Merapi Timur-Lahat,WRI1000913,220.0,-3.7241,103.6894,Coal,,PT. Bukit Pembangkit Inovatif (PT BA 59.75%  PT PJB 29.15% dan PT Navigate Innovative Indonesia (PT NII) 11.1%),Indonesia Power Generation,,,,,1197.23
+IDN,Indonesia,PLTU Banten 1 - Suralaya unit 8,WRI1000914,625.0,-6.0585,106.4646,Coal,,PLN -.PT Indonesia Power - 2010,Indonesia Power Generation,,,,,3401.23
+IDN,Indonesia,PLTU Banten 2 - Labuhan,WRI1000915,600.0,-6.3919,105.8288,Coal,,PLN / 2010,Indonesia Power Generation,,,,,3265.18
+IDN,Indonesia,PLTU Banten 3 - Teluk Naga/Lontar,WRI1000916,945.0,-6.0585,106.4646,Coal,,PLN + Dongfang Electrik Corp  PT Dalle Energy,Indonesia Power Generation,,,,,5142.66
+IDN,Indonesia,PLTU Bilibili,WRI1000918,2.0,-2.5213,121.357,Coal,,PLN-South&South East Sulawesi Regional Unit,Indonesia Power Generation,,,,,10.88
+IDN,Indonesia,PLTU Bukit Asam,WRI1000919,30.0,-3.7316,103.7975,Coal,,PT BA for own use,Indonesia Power Generation,,,,,163.25
+IDN,Indonesia,PLTU Cilacap 1 & 2,WRI1000920,600.0,-7.7513,109.0186,Coal,,PT. Sumber Segara Primadaya,Indonesia Power Generation,,,,,3265.18
+IDN,Indonesia,PLTU Cirebon,WRI1000921,660.0,-6.7704,108.6151,Coal,,PT. Cirebon Electric Power,Indonesia Power Generation,,,,,3591.7
+IDN,Indonesia,PLTU Embalut - Tanjung Batu,WRI1000925,50.0,-0.5,117.15,Coal,,PT. Cahaya Fajar Kaltim,Indonesia Power Generation,,,,,272.09
+IDN,Indonesia,PLTU Gresik,WRI1000929,600.0,-7.1633,112.6615,Coal,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,,,,,3265.18
+IDN,Indonesia,PLTU Hendratna,WRI1000932,5.0,-2.5213,121.357,Coal,,PT. Hendratna Plywood,Indonesia Power Generation,,,,,27.2
+IDN,Indonesia,PLTU Jabar Selatan - Pelabuhan Ratu,WRI1000938,1050.0,-7.0242,106.5464,Coal,,PLN,Indonesia Power Generation,,,,,5714.07
+IDN,Indonesia,PLTU Jawa Barat - Indramayu,WRI1000939,990.0,-6.2747,107.9704,Coal,,PLN + China National Electric Engineering Co.  Ltd. (CNEEC),Indonesia Power Generation,,,,,5387.55
+IDN,Indonesia,PLTU Jawa Tengah 1 - Rembang,WRI1000940,630.0,-6.636,111.4749,Coal,,PLN(EPC : Zeland-Priamanaya-Tronoh),Indonesia Power Generation,,,,,3428.44
+IDN,Indonesia,PLTU Kaur,WRI1000943,200.0,-2.5213,121.357,Coal,,PLN,Indonesia Power Generation,,,,,1088.39
+IDN,Indonesia,PLTU Keramasan,WRI1000945,25.0,-2.5213,121.357,Coal,,PLN-South Sumatera Generation Unit,Indonesia Power Generation,,,,,136.04
+IDN,Indonesia,PLTU Kupang,WRI1000947,30.0,-2.5213,121.357,Coal,,PT. Indonesia Power & electrindo Perkasa Utama,Indonesia Power Generation,,,,,163.25
+IDN,Indonesia,PLTU Labuhan Angin,WRI1000948,230.0,1.7176,98.7265,Coal,,PLN - North Sumatera Generation Unit,Indonesia Power Generation,,,,,1251.65
+IDN,Indonesia,PLTU Lati,WRI1000949,14.0,-2.5213,121.357,Coal,,PLN - East Kalimantan Regional Unit,Indonesia Power Generation,,,,,76.18
+IDN,Indonesia,PLTU Listrindo,WRI1000950,2.5,-2.5213,121.357,Coal,,PT. Listrindo (IPP),Indonesia Power Generation,,,,,13.6
+IDN,Indonesia,PLTU Muara Karang,WRI1000954,400.0,-6.1069,106.7882,Coal,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,,,,,2176.79
+IDN,Indonesia,PLTU NAD-Nagan Raya,WRI1000956,220.0,4.1089,96.1972,Coal,,PLN (EPC : Sinohydro Co. Ltd),Indonesia Power Generation,,,,,1197.23
+IDN,Indonesia,PLTU Ombilin - Sijantang - Sawahlunto,WRI1000960,200.0,-0.6094,100.7535,Coal,,PLN-South Sumatera Generation Unit,Indonesia Power Generation,,,,,1088.39
+IDN,Indonesia,PLTU Paiton I Unit 7 & 8,WRI1000941,5355.0,-7.7184,113.5827,Coal,,PT. Paiton Energy Corp,Indonesia Power Generation,,,,,29141.78
+IDN,Indonesia,PLTU Pakerin,WRI1000965,34.0,-2.5213,121.357,Coal,,PT. Pakerin (pulp industry),Indonesia Power Generation,,,,,185.02
+IDN,Indonesia,PLTU Pangkalan Bun,WRI1000966,14.0,-2.6833,111.6167,Coal,,PT. Energi Listrik Indonesia (subsidiary of PT. Eksploitasi Energi Indonesia),Indonesia Power Generation,,,,,76.18
+IDN,Indonesia,PLTU Pangkalan Susu 1 & 2,WRI1000967,400.0,4.1196,98.2555,Coal,,PLN (EPC : PT. Bagus Karya  Guangdong Power Engineering  PT. Nincec Multi Dimensi),Indonesia Power Generation,,,,,2176.79
+IDN,Indonesia,PLTU Perak,WRI1000970,100.0,-7.2492,112.7508,Coal,,PLN - PT. Indonesia Power,Indonesia Power Generation,,,,,544.19
+IDN,Indonesia,PLTU Priok 3 & 4,WRI1000972,100.0,-6.1071,106.8716,Coal,,PT. Indonesia Power,Indonesia Power Generation,,,,,544.19
+IDN,Indonesia,PLTU Rancong,WRI1000974,30.0,-2.5213,121.357,Coal,,PT. Jorindo Aceh Power,Indonesia Power Generation,,,,,163.25
+IDN,Indonesia,PLTU Sanggau,WRI1000975,14.0,-2.5213,121.357,Coal,,PLN,Indonesia Power Generation,,,,,76.18
+IDN,Indonesia,PLTU Simpang Belimbing,WRI1000978,227.0,-3.4,104.1158,Coal,,PT. Guo Hua Energy Musi Makmur,Indonesia Power Generation,,,,,1235.32
+IDN,Indonesia,PLTU Sulawesi Selatan - Barru/FTP1,WRI1000979,100.0,-4.2931,119.6326,Coal,,PLN-South&South East Sulawesi Regional Unit,Indonesia Power Generation,,,,,544.19
+IDN,Indonesia,PLTU Sumbar - Teluk sirih Unit 1,WRI1000980,112.0,-1.0772,100.3727,Coal,,PLN (EPC: CNTIC (China National Tecnical Import Corporation)),Indonesia Power Generation,,,,,609.5
+IDN,Indonesia,PLTU Suparma,WRI1000981,27.0,-2.5213,121.357,Coal,,PT. Suparma (pulp industry),Indonesia Power Generation,,,,,146.93
+IDN,Indonesia,PLTU Suralaya,WRI1000982,3400.0,-5.892,106.03,Coal,,PLN -.PT Indonesia Power,Indonesia Power Generation,,,,,18502.72
+IDN,Indonesia,PLTU Tabalong,WRI1000983,60.0,-2.5213,121.357,Coal,,PT. Makmur Sejahtera Wisesa (owned by PT. Adaro),Indonesia Power Generation,,,,,326.51
+IDN,Indonesia,PLTU Tambak Lorok,WRI1000984,300.0,-6.9507,110.4304,Coal,,PLN - PT. Indonesia Power,Indonesia Power Generation,,,,,1632.59
+IDN,Indonesia,PLTU Tanjung Alam Perkasa,WRI1000985,7.5,-2.5213,121.357,Coal,,PT. Tanjung Alam Perkasa,Indonesia Power Generation,,,,,40.81
+IDN,Indonesia,PLTU Tanjung Enim -Bukit Asam,WRI1000988,260.0,-3.7316,103.7975,Coal,,PLN-South Sumatera Generation Unit,Indonesia Power Generation,,,,,1414.91
+IDN,Indonesia,PLTU Tanjung Jati B,WRI1000990,1320.0,-6.446,110.7423,Coal,,PT. Central Java Power,Indonesia Power Generation,,,,,7183.4
+IDN,Indonesia,PLTU Tanjung Jati B - expansion,WRI1000991,1324.0,-6.446,110.7423,Coal,,PT. Central Java Power (EPC : Korea Midland Power Co),Indonesia Power Generation,,,,,7205.17
+IDN,Indonesia,PLTU Tanjung Kasam,WRI1000992,110.0,1.0455,104.133,Coal,,PT. Tanjung Kasam Power Batam (PT. TJK Power),Indonesia Power Generation,,,,,598.61
+IDN,Indonesia,PLTU Tarahan # 1  2,WRI1000994,200.0,-5.518,105.35,Coal,,Indonesia Power,Indonesia Power Generation,,,,,1088.39
+IDN,Indonesia,PLTU Tarahan 3 & 4 - Sebalang,WRI1000995,200.0,-5.518,105.35,Coal,,PLN,Indonesia Power Generation,,,,,1088.39
+IDN,Indonesia,PLTU Tello,WRI1000997,25.0,-5.14,119.4221,Coal,,PLN-South&South East Sulawesi Regional Unit,Indonesia Power Generation,,,,,136.04
+IDN,Indonesia,PLTU Tonasa II (Boiler Turbine Generator),WRI1000999,70.0,-4.7846,119.6163,Coal,,PT. Semen Gresik Tbk/PT. Semen Indonesia,Indonesia Power Generation,,,,,380.93
+IDN,Indonesia,Pacitan power station,WRI1075812,630.0,-8.2578,111.3736,Coal,2011.0,PT PLN Persero,GCPT,,,,,3428.44
+IDN,Indonesia,Pejengkolan/Mrica,WRI1000801,1.4,-7.5694,109.8006,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,2.83,2.23,2.96,3.02,3.01
+IDN,Indonesia,Pekanbaru Tenayan power station,WRI1075813,220.0,0.5644,101.5234,Coal,2016.0,PT PLN Persero,GCPT,,,,,1197.23
+IDN,Indonesia,Pemaron BOO,WRI1000802,45.0,-8.1189,115.0887,Oil,,PT. Cogindo DayaBersama - rental,Indonesia Power Generation,,,,,81.23
+IDN,Indonesia,Perawang Mill power station,WRI1075814,755.0,0.6893,101.6191,Coal,2009.0,PT Indah Kiat Pulp & Paper,GCPT,,,,,4108.69
+IDN,Indonesia,Pesanggaran,WRI1000803,75.78,-8.7157,115.214,Oil,,INDONESIA POWER UNIT,Indonesia Power Generation,,,,,136.79
+IDN,Indonesia,Pesanggaran BOO,WRI1000804,75.0,-8.7157,115.214,Oil,,Anggreko International - rental,Indonesia Power Generation,,,,,135.38
+IDN,Indonesia,Pesanggaran BOT,WRI1000805,51.0,-8.7157,115.214,Oil,,Anggreko International - rental,Indonesia Power Generation,,,,,92.06
+IDN,Indonesia,Plengan/Saguling,WRI1000806,6.87,-6.9039,107.6186,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,24.7,24.04,23.47,26.71,23.28
+IDN,Indonesia,Purwakarta Indorama Power Station,WRI1075815,60.0,-6.5539,107.4137,Coal,2006.0,PT Indorama Synthetics Tbk,GCPT,,,,,326.51
+IDN,Indonesia,Riam Kanan/pangeran Muhamad Nur,WRI1001004,30.0,-3.5156,115.0074,Hydro,,PLN,Indonesia Power Generation,102.63,81.56,87.65,97.75,102.52
+IDN,Indonesia,Saguling,WRI1001005,700.72,-6.9126,107.3663,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,2110.52,1512.59,2024.74,2178.25,2110.52
+IDN,Indonesia,Sempor/Mrica,WRI1001009,1.0,-7.4733,109.3331,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,3.35,3.45,3.96,3.31,3.53
+IDN,Indonesia,Sengguruh - Brantas,WRI1001010,29.0,-8.1764,112.551,Hydro,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,99.96,68.14,80.5,104.17,99.98
+IDN,Indonesia,Sidorejo/Mrica,WRI1001013,1.4,-7.4764,110.2622,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,3.78,3.83,4.47,3.98,4.23
+IDN,Indonesia,Sigura gura (asahan II),WRI1001014,286.0,2.5196,99.2793,Hydro,,PT. Indonesia Asahan aluminium,Indonesia Power Generation,870.63,615.78,742.08,800.14,835.99
+IDN,Indonesia,Silae,WRI1001015,43.7,-0.8917,119.8707,Oil,,PLN-Nth & Ctrl Sulawesi & Gorontalo Reg Unit,Indonesia Power Generation,,,,,78.88
+IDN,Indonesia,Singkarak,WRI1001017,175.0,-0.6909,100.6034,Hydro,,PLN-South Sumatera Generation Unit,Indonesia Power Generation,551.31,462.3,484.64,533.52,559.21
+IDN,Indonesia,Sipansihaporas,WRI1001018,50.0,1.7427,98.7792,Hydro,,PLN - North Sumatera Generation Unit,Indonesia Power Generation,160.65,122.7,148.67,163.59,167.37
+IDN,Indonesia,Sulawesi Mining power station,WRI1075816,280.0,-2.8274,122.1553,Coal,2016.0,Sulawesi Mining Investment,GCPT,,,,,1523.75
+IDN,Indonesia,Suppa - Pare pare,WRI1001020,60.0,-4.0135,119.6255,Oil,,PT. Makasar Power (Alsons Power Holdings Corp + Toyota Tsusho Corp/Tomen + Singapore Power),Indonesia Power Generation,,,,,108.3
+IDN,Indonesia,Sutami / Karangkates - Brantas,WRI1001021,105.0,-8.1606,112.4443,Hydro,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,371.79,266.78,301.33,387.04,371.86
+IDN,Indonesia,Talang Padang,WRI1001023,12.5,-0.9492,100.3543,Oil,,PLN-South Sumatera Generation Unit,Indonesia Power Generation,,,,,22.56
+IDN,Indonesia,Tangga (asahan II),WRI1001024,317.0,2.5479,99.3028,Hydro,,PT. Indonesia Asahan aluminium,Indonesia Power Generation,965.0,682.53,822.52,886.87,926.6
+IDN,Indonesia,Tanjung Awar-Awar power station,WRI1075817,700.0,-6.8105,111.9955,Coal,2012.0,PT PLN Persero,GCPT,,,,,3809.38
+IDN,Indonesia,Tegineneng,WRI1001028,28.2,-5.6015,104.7988,Oil,,PLN-South Sumatera Generation Unit,Indonesia Power Generation,,,,,50.9
+IDN,Indonesia,Tello,WRI1001031,50.092,-5.14,119.4221,Oil,,PLN-South&South East Sulawesi Regional Unit,Indonesia Power Generation,,,,,90.42
+IDN,Indonesia,Tenau Kupang,WRI1001033,34.73,-10.1667,123.5833,Oil,,PLN - East Nusa Tenggara Regional Unit/NTT,Indonesia Power Generation,,,,,62.69
+IDN,Indonesia,Timo / Mrica,WRI1001035,12.0,-6.9485,110.4069,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,36.17,27.97,34.2,37.89,37.79
+IDN,Indonesia,Tulungagung - Brantas,WRI1001038,36.0,-8.0657,111.9025,Hydro,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,125.46,98.39,106.37,124.04,132.82
+IDN,Indonesia,Ubrug/saguling,WRI1001039,18.36,-6.9039,107.6186,Hydro,,PLN - PT. Indonesia Power,Indonesia Power Generation,67.6,62.66,61.15,72.72,62.42
+IDN,Indonesia,Ulubelu 1 & 2,WRI1001040,110.0,-5.3096,104.5733,Geothermal,,PT. PLN,Indonesia Power Generation,,,,,
+IDN,Indonesia,Wayang Windu,WRI1001044,227.0,-7.1966,107.6258,Geothermal,,PT. Star Energy,Indonesia Power Generation,,,,,
+IDN,Indonesia,Wlingi - Brantas,WRI1001045,54.0,-8.0776,112.3311,Hydro,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,158.18,138.62,149.71,161.31,165.44
+IDN,Indonesia,Wonorejo - Pamekasan,WRI1001046,6.3,-8.1136,112.2869,Hydro,,PLN - Java Bali Generation Unit / PT. PJB,Indonesia Power Generation,24.89,17.37,21.45,26.43,24.77

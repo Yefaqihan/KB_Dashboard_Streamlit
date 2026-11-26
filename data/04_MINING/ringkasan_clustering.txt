@@ -1,0 +1,1 @@
+Clustering K-Means pada 960 unit kota-bulan (ERA5 2016-2025) menghasilkan k=2 cluster optimal dengan silhouette score 0.3963. Reduksi PCA 2 dimensi menangkap 75.9% variasi fitur. Kota dengan potensi radiasi surya rata-rata tertinggi adalah Denpasar (236.53 W/m2), sedangkan kecepatan angin 10m tertinggi berada di Denpasar (9.76 km/h).

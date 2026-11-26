@@ -1,0 +1,12 @@
+feature,vif,status
+temperature_2m,7.172474051002141,DIPAKAI (VIF <= 10)
+wind_gusts_10m,6.514125314173438,DIPAKAI (VIF <= 10)
+relative_humidity_2m,5.411079249833438,DIPAKAI (VIF <= 10)
+wind_speed_10m,4.90115102440989,DIPAKAI (VIF <= 10)
+surface_pressure,3.1204123619346715,DIPAKAI (VIF <= 10)
+direct_radiation,2.976614774587988,DIPAKAI (VIF <= 10)
+diffuse_radiation,2.199009425578004,DIPAKAI (VIF <= 10)
+cloud_cover,1.2646179669897735,DIPAKAI (VIF <= 10)
+precipitation,1.1084273517987284,DIPAKAI (VIF <= 10)
+shortwave_radiation,1000799917193443.5,DIBUANG (VIF > 10)
+direct_normal_irradiance,11.3,DIBUANG (VIF > 10)
