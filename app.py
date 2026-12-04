@@ -173,6 +173,7 @@ def render_page_1(data: dict[str, pd.DataFrame], coords: pd.DataFrame,
             },
             title="Peta Sebaran Potensi 8 Kota",
         )
+        fig_map.update_layout(height=510)
         st.plotly_chart(fig_map, width="stretch")
 
     with col_bar:
@@ -186,7 +187,9 @@ def render_page_1(data: dict[str, pd.DataFrame], coords: pd.DataFrame,
             text_auto=".0f",
             color_discrete_sequence=["#f59e0b"],
         )
-        fig_surya.update_layout(height=200, margin={"l": 0, "r": 10, "t": 35, "b": 0})
+        fig_surya.update_yaxes(dtick=1, tickmode="linear")
+        fig_surya.update_traces(textposition="outside", cliponaxis=False)
+        fig_surya.update_layout(height=250, margin={"l": 0, "r": 40, "t": 35, "b": 0})
         st.plotly_chart(fig_surya, width="stretch")
 
         fig_angin = px.bar(
@@ -199,7 +202,9 @@ def render_page_1(data: dict[str, pd.DataFrame], coords: pd.DataFrame,
             text_auto=".1f",
             color_discrete_sequence=["#0ea5e9"],
         )
-        fig_angin.update_layout(height=200, margin={"l": 0, "r": 10, "t": 35, "b": 0})
+        fig_angin.update_yaxes(dtick=1, tickmode="linear")
+        fig_angin.update_traces(textposition="outside", cliponaxis=False)
+        fig_angin.update_layout(height=250, margin={"l": 0, "r": 40, "t": 35, "b": 0})
         st.plotly_chart(fig_angin, width="stretch")
 
     st.subheader("Ringkasan Angka per Kota")
